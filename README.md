@@ -59,78 +59,78 @@ The global **Database Performance Monitoring (DPM) and Observability** market is
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub Stars_Count (descending). Click any Stars_Badge to view the repository's stargazers.*
 
-- **[DuckDB Query Profiler (`EXPLAIN ANALYZE`)](https://github.com/duckdb/duckdb)** [![GitHub Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
+- **[DuckDB Query Profiler (`EXPLAIN ANALYZE`)](https://github.com/duckdb/duckdb)** [![GitHub_Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
   Built-in operator-level query profiler in DuckDB outputting detailed timing, cardinality, and memory consumption trees in JSON, Graphviz, or terminal box formats.
 
-- **[pg_stat_statements & auto_explain (PostgreSQL)](https://github.com/postgres/postgres)** [![GitHub Stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
+- **[pg_stat_statements & auto_explain (PostgreSQL)](https://github.com/postgres/postgres)** [![GitHub_Stars](https://img.shields.io/github/stars/postgres/postgres?style=social&color=white)](https://github.com/postgres/postgres/stargazers)  
   Essential built-in PostgreSQL extensions that track normalized SQL execution statistics (`total_exec_time`, `mean_exec_time`, `shared_blks_hit/read`) and automatically log slow `EXPLAIN` plans.
 
-- **[Vitess (`vttablet` Query Profiler)](https://github.com/vitessio/vitess)** [![GitHub Stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
+- **[Vitess (`vttablet` Query Profiler)](https://github.com/vitessio/vitess)** [![GitHub_Stars](https://img.shields.io/github/stars/vitessio/vitess?style=social&color=white)](https://github.com/vitessio/vitess/stargazers)  
   Cloud-native sharded MySQL clustering system featuring built-in query profiling, `/debug/queryz` latency histograms, and query plan caching.
 
-- **[FlameGraph (Brendan Gregg)](https://github.com/brendangregg/FlameGraph)** [![GitHub Stars](https://img.shields.io/github/stars/brendangregg/FlameGraph?style=social&color=white)](https://github.com/brendangregg/FlameGraph/stargazers)  
+- **[FlameGraph (Brendan Gregg)](https://github.com/brendangregg/FlameGraph)** [![GitHub_Stars](https://img.shields.io/github/stars/brendangregg/FlameGraph?style=social&color=white)](https://github.com/brendangregg/FlameGraph/stargazers)  
   Open-source stack trace visualizer widely used alongside `perf` and eBPF profilers to generate CPU and off-CPU flame graphs of database query execution internals.
 
-- **[pgHero](https://github.com/ankane/pghero)** [![GitHub Stars](https://img.shields.io/github/stars/ankane/pghero?style=social&color=white)](https://github.com/ankane/pghero/stargazers)  
+- **[pgHero](https://github.com/ankane/pghero)** [![GitHub_Stars](https://img.shields.io/github/stars/ankane/pghero?style=social&color=white)](https://github.com/ankane/pghero/stargazers)  
   Lightweight, open-source performance dashboard for PostgreSQL surfacing long-running queries, missing indexes, unused indexes, duplicate indexes, and table bloat.
 
-- **[Coroot](https://github.com/coroot/coroot)** [![GitHub Stars](https://img.shields.io/github/stars/coroot/coroot?style=social&color=white)](https://github.com/coroot/coroot/stargazers)  
+- **[Coroot](https://github.com/coroot/coroot)** [![GitHub_Stars](https://img.shields.io/github/stars/coroot/coroot?style=social&color=white)](https://github.com/coroot/coroot/stargazers)  
   Open-source eBPF-based observability platform featuring built-in query profiling, slow query tracking, and lock contention diagnostics for PostgreSQL, MySQL, MongoDB, and Redis.
 
-- **[OpenTelemetry Database Semantic Conventions & Collectors](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
+- **[OpenTelemetry Database Semantic Conventions & Collectors](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
   Vendor-neutral open-source telemetry collectors and database receivers (`postgresql`, `mysql`, `mongodb`, `sqlserver`) for exporting query latency metrics and trace spans to Grafana or Jaeger.
 
-- **[pgBadger](https://github.com/darold/pgbadger)** [![GitHub Stars](https://img.shields.io/github/stars/darold/pgbadger?style=social&color=white)](https://github.com/darold/pgbadger/stargazers)  
+- **[pgBadger](https://github.com/darold/pgbadger)** [![GitHub_Stars](https://img.shields.io/github/stars/darold/pgbadger?style=social&color=white)](https://github.com/darold/pgbadger/stargazers)  
   Fast, zero-dependency PostgreSQL log analyzer written in Perl that parses slow query logs into rich interactive HTML reports with hourly query distributions, lock stats, and slowest queries.
 
-- **[Prometheus PostgreSQL Exporter](https://github.com/prometheus-community/postgres_exporter)** [![GitHub Stars](https://img.shields.io/github/stars/prometheus-community/postgres_exporter?style=social&color=white)](https://github.com/prometheus-community/postgres_exporter/stargazers)  
+- **[Prometheus PostgreSQL Exporter](https://github.com/prometheus-community/postgres_exporter)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus-community/postgres_exporter?style=social&color=white)](https://github.com/prometheus-community/postgres_exporter/stargazers)  
   Official Prometheus exporter for PostgreSQL metrics, exporting `pg_stat_statements`, lock contention, and replication lag into Grafana dashboards.
 
-- **[PEV2 (Postgres Explain Visualizer 2)](https://github.com/dalibo/pev2)** [![GitHub Stars](https://img.shields.io/github/stars/dalibo/pev2?style=social&color=white)](https://github.com/dalibo/pev2/stargazers)  
+- **[PEV2 (Postgres Explain Visualizer 2)](https://github.com/dalibo/pev2)** [![GitHub_Stars](https://img.shields.io/github/stars/dalibo/pev2?style=social&color=white)](https://github.com/dalibo/pev2/stargazers)  
   Modern open-source web visualizer for PostgreSQL `EXPLAIN (ANALYZE, BUFFERS)` plans that highlights expensive nodes, row estimation mismatches, disk spills, and I/O bottlenecks.
 
-- **[pg_activity](https://github.com/dalibo/pg_activity)** [![GitHub Stars](https://img.shields.io/github/stars/dalibo/pg_activity?style=social&color=white)](https://github.com/dalibo/pg_activity/stargazers)  
+- **[pg_activity](https://github.com/dalibo/pg_activity)** [![GitHub_Stars](https://img.shields.io/github/stars/dalibo/pg_activity?style=social&color=white)](https://github.com/dalibo/pg_activity/stargazers)  
   Interactive `top`-like command-line utility for real-time PostgreSQL query profiling, displaying active running queries, wait events, CPU/memory usage, and blocking PIDs.
 
-- **[Prometheus MySQLd Exporter](https://github.com/prometheus/mysqld_exporter)** [![GitHub Stars](https://img.shields.io/github/stars/prometheus/mysqld_exporter?style=social&color=white)](https://github.com/prometheus/mysqld_exporter/stargazers)  
+- **[Prometheus MySQLd Exporter](https://github.com/prometheus/mysqld_exporter)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/mysqld_exporter?style=social&color=white)](https://github.com/prometheus/mysqld_exporter/stargazers)  
   Official Prometheus exporter for MySQL and MariaDB server metrics, including Performance Schema query digest latencies and InnoDB buffer pool stats.
 
-- **[Dexter (PostgreSQL Index Advisor)](https://github.com/ankane/dexter)** [![GitHub Stars](https://img.shields.io/github/stars/ankane/dexter?style=social&color=white)](https://github.com/ankane/dexter/stargazers)  
+- **[Dexter (PostgreSQL Index Advisor)](https://github.com/ankane/dexter)** [![GitHub_Stars](https://img.shields.io/github/stars/ankane/dexter?style=social&color=white)](https://github.com/ankane/dexter/stargazers)  
   Open-source automatic indexer for PostgreSQL that ingests slow query logs or `pg_stat_statements` and tests hypothetical indexes via `HypoPG` to recommend high-impact optimizations.
 
-- **[mtools (`mloginfo` / `mplotqueries`)](https://github.com/rueckstiess/mtools)** [![GitHub Stars](https://img.shields.io/github/stars/rueckstiess/mtools?style=social&color=white)](https://github.com/rueckstiess/mtools/stargazers)  
+- **[mtools (`mloginfo` / `mplotqueries`)](https://github.com/rueckstiess/mtools)** [![GitHub_Stars](https://img.shields.io/github/stars/rueckstiess/mtools?style=social&color=white)](https://github.com/rueckstiess/mtools/stargazers)  
   Open-source Python log parsing and visualization suite for profiling MongoDB slow query logs, index scans, and connection spikes.
 
-- **[HypoPG](https://github.com/HypoPG/hypopg)** [![GitHub Stars](https://img.shields.io/github/stars/HypoPG/hypopg?style=social&color=white)](https://github.com/HypoPG/hypopg/stargazers)  
+- **[HypoPG](https://github.com/HypoPG/hypopg)** [![GitHub_Stars](https://img.shields.io/github/stars/HypoPG/hypopg?style=social&color=white)](https://github.com/HypoPG/hypopg/stargazers)  
   PostgreSQL extension adding support for hypothetical (virtual) indexes so DBAs and profilers can test whether an index improves an `EXPLAIN` plan without incurring disk or write overhead.
 
-- **[pt-query-digest (Percona Toolkit)](https://github.com/percona/percona-toolkit)** [![GitHub Stars](https://img.shields.io/github/stars/percona/percona-toolkit?style=social&color=white)](https://github.com/percona/percona-toolkit/stargazers)  
+- **[pt-query-digest (Percona Toolkit)](https://github.com/percona/percona-toolkit)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/percona-toolkit?style=social&color=white)](https://github.com/percona/percona-toolkit/stargazers)  
   Industry-standard open-source command-line query profiler that parses MySQL slow logs, `tcpdump` traffic, and general logs to rank queries by total response time and variance.
 
-- **[Percona Monitoring and Management (PMM)](https://github.com/percona/pmm)** [![GitHub Stars](https://img.shields.io/github/stars/percona/pmm?style=social&color=white)](https://github.com/percona/pmm/stargazers)  
+- **[Percona Monitoring and Management (PMM)](https://github.com/percona/pmm)** [![GitHub_Stars](https://img.shields.io/github/stars/percona/pmm?style=social&color=white)](https://github.com/percona/pmm/stargazers)  
   Flagship open-source database observability and Query Analytics (QAN) platform providing granular query profiling, explain plans, and metrics for MySQL, PostgreSQL, MongoDB, and Valkey.
 
-- **[PoWA (PostgreSQL Workload Analyzer)](https://github.com/powa-team/powa)** [![GitHub Stars](https://img.shields.io/github/stars/powa-team/powa?style=social&color=white)](https://github.com/powa-team/powa/stargazers)  
+- **[PoWA (PostgreSQL Workload Analyzer)](https://github.com/powa-team/powa)** [![GitHub_Stars](https://img.shields.io/github/stars/powa-team/powa?style=social&color=white)](https://github.com/powa-team/powa/stargazers)  
   Open-source workload profiler for PostgreSQL aggregating `pg_stat_statements`, `pg_qualstats`, and `pg_stat_kcache` into a unified web UI with automated index suggestions.
 
-- **[innotop](https://github.com/innotop/innotop)** [![GitHub Stars](https://img.shields.io/github/stars/innotop/innotop?style=social&color=white)](https://github.com/innotop/innotop/stargazers)  
+- **[innotop](https://github.com/innotop/innotop)** [![GitHub_Stars](https://img.shields.io/github/stars/innotop/innotop?style=social&color=white)](https://github.com/innotop/innotop/stargazers)  
   Real-time terminal-based query profiler and monitor for MySQL and InnoDB showing currently executing queries, lock waits, transaction lists, and buffer pool metrics.
 
-- **[SQLCommenter (Google)](https://github.com/google/sqlcommenter)** [![GitHub Stars](https://img.shields.io/github/stars/google/sqlcommenter?style=social&color=white)](https://github.com/google/sqlcommenter/stargazers)  
+- **[SQLCommenter (Google)](https://github.com/google/sqlcommenter)** [![GitHub_Stars](https://img.shields.io/github/stars/google/sqlcommenter?style=social&color=white)](https://github.com/google/sqlcommenter/stargazers)  
   Open-source ORM instrumentation library that injects application route, controller, and OpenTelemetry trace context as SQL comments for end-to-end query profiling.
 
-- **[pg_qualstats](https://github.com/powa-team/pg_qualstats)** [![GitHub Stars](https://img.shields.io/github/stars/powa-team/pg_qualstats?style=social&color=white)](https://github.com/powa-team/pg_qualstats/stargazers)  
+- **[pg_qualstats](https://github.com/powa-team/pg_qualstats)** [![GitHub_Stars](https://img.shields.io/github/stars/powa-team/pg_qualstats?style=social&color=white)](https://github.com/powa-team/pg_qualstats/stargazers)  
   PostgreSQL extension that records statistics on predicates (`WHERE` and `JOIN` clauses) executed across queries to identify missing indexes automatically.
 
-- **[pg_stat_kcache](https://github.com/powa-team/pg_stat_kcache)** [![GitHub Stars](https://img.shields.io/github/stars/powa-team/pg_stat_kcache?style=social&color=white)](https://github.com/powa-team/pg_stat_kcache/stargazers)  
+- **[pg_stat_kcache](https://github.com/powa-team/pg_stat_kcache)** [![GitHub_Stars](https://img.shields.io/github/stars/powa-team/pg_stat_kcache?style=social&color=white)](https://github.com/powa-team/pg_stat_kcache/stargazers)  
   PostgreSQL extension gathering real OS-level CPU time and physical disk read/write statistics per query beyond PostgreSQL's internal buffer counters.
 
-- **[pg_sentinel](https://github.com/pgsentinel/pgsentinel)** [![GitHub Stars](https://img.shields.io/github/stars/pgsentinel/pgsentinel?style=social&color=white)](https://github.com/pgsentinel/pgsentinel/stargazers)  
+- **[pg_sentinel](https://github.com/pgsentinel/pgsentinel)** [![GitHub_Stars](https://img.shields.io/github/stars/pgsentinel/pgsentinel?style=social&color=white)](https://github.com/pgsentinel/pgsentinel/stargazers)  
   Open-source PostgreSQL extension providing Active Session History (ASH) sampling to capture second-by-second query execution states, wait events, and session bottlenecks.
 
-- **[pg_wait_sampling](https://github.com/postgrespro/pg_wait_sampling)** [![GitHub Stars](https://img.shields.io/github/stars/postgrespro/pg_wait_sampling?style=social&color=white)](https://github.com/postgrespro/pg_wait_sampling/stargazers)  
+- **[pg_wait_sampling](https://github.com/postgrespro/pg_wait_sampling)** [![GitHub_Stars](https://img.shields.io/github/stars/postgrespro/pg_wait_sampling?style=social&color=white)](https://github.com/postgrespro/pg_wait_sampling/stargazers)  
   Lightweight PostgreSQL extension providing sampling-based statistics of wait events per query and session.
 
 ---
@@ -160,4 +160,4 @@ If you found this curated list helpful:
 
 ## 📜 Disclaimer
 
-This list is maintained for educational and informational purposes. Pricing, free tier limits, company valuations, and GitHub star counts are subject to change—always verify directly with the respective vendor or repository.
+This list is maintained for educational and informational purposes. Pricing, free tier limits, company valuations, and GitHub Stars_Counts are subject to change—always verify directly with the respective vendor or repository.
