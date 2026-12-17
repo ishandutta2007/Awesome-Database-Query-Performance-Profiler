@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Query Profiler & Performance Advisor](https://mongodb.com)**  
-
-  Built-in visual query profiler for MongoDB Atlas that pinpoints slow-running operations, inspects execution stats (`IXSCAN` vs. `COLLSCAN`), and automatically recommends compound indexes.
-
-
-
-- **[SolarWinds Database Performance Monitor (DPM)](https://solarwinds.com)**  
-
-  Cloud-native SaaS database performance profiler offering second-by-second query latency analysis, execution plan inspection, and anomaly detection for MySQL, PostgreSQL, MongoDB, and Redis.
-
-
-
-- **[pganalyze](https://pganalyze.com)**  
-
-  Specialized PostgreSQL performance monitoring and query tuning platform that automatically collects `EXPLAIN` plans, analyzes vacuum/bloat behavior, and provides actionable index recommendations.
-
-
-
-- **[EverSQL](https://eversql.com)**  
-
-  AI-powered SQL query optimizer and index advisor that analyzes slow queries, rewrites inefficient SQL statements, and generates optimal composite indexes for MySQL and PostgreSQL.
-
-
-
-- **[Datadog Database Monitoring (DBM)](https://datadoghq.com)**  
-
-  Full-stack cloud database profiler connecting normalized query performance metrics and explain plans directly to distributed APM traces, hosts, and application services.
-
-
-
-- **[New Relic Database Monitoring](https://newrelic.com)**  
-
-  Observability and query profiling platform providing slow query traces, wait-state analysis, and end-to-end transaction correlation across relational and NoSQL databases.
-
-
-
-- **[OtterTune](https://ottertune.com)**  
-
-  Machine-learning-driven database tuning and profiling service that analyzes query workloads and runtime metrics to optimize PostgreSQL and MySQL knobs, indexes, and queries.
-
-
-
-- **[DBmarlin](https://dbmarlin.com)**  
-
-  Cross-platform database performance monitoring and query profiling solution featuring time-slice wait analysis, change detection, and execution plan tracking across Oracle, SQL Server, PostgreSQL, and MySQL.
-
-
-
-- **[Percona Monitoring and Management (PMM - Managed / Enterprise)](https://percona.com)**  
-
-  Enterprise-supported deployment of Percona's database observability suite featuring deep Query Analytics (QAN) for dissecting query fingerprints, execution counts, and latency distributions.
-
-
-
-- **[Redgate SQL Monitor](https://red-gate.com)**  
-
-  Comprehensive performance monitoring and query profiling platform for SQL Server, PostgreSQL, MySQL, and Oracle featuring real-time wait statistics, blocking chain detection, and query plan analysis.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Datadog Database Monitoring (DBM)](https://datadoghq.com)** | Full-stack cloud database profiler connecting normalized query performance metrics and explain plans directly to distributed APM traces, hosts, and application services. | $70/database host/month (annual) or $84/database host/month (PAYG) | 14-day free trial with full access to Database Monitoring, APM, and Infrastructure monitoring | ~$60B–$67.5B market cap / $3.43B annual revenue (FY2025) |
+| **[MongoDB Atlas Query Profiler & Performance Advisor](https://mongodb.com)** | Built-in visual query profiler for MongoDB Atlas that pinpoints slow-running operations, inspects execution stats (`IXSCAN` vs. `COLLSCAN`), and automatically recommends compound indexes. | $0.011/hour (Flex, capped ~$30/month); $0.08/hour (~$57/month) for Dedicated M10+ | Free forever (M0 tier): 512 MB storage, shared RAM/vCPU, 100 ops/sec, 500 concurrent connections, 10 GB/month outbound data, 1 cluster/project | ~$20.7B–$21B market cap / ~$2.46B–$2.5B annual revenue (FY2026) |
+| **[New Relic Database Monitoring](https://newrelic.com)** | Observability and query profiling platform providing slow query traces, wait-state analysis, and end-to-end transaction correlation across relational and NoSQL databases. | $0/month (Free); paid plans charge $0.40/GB beyond free ingest | Free forever: 100 GB/month data ingest, 1 Full Platform User, unlimited Basic Users, 500 synthetic checks | ~$6.5B acquisition valuation (2023) / ~$1B annual revenue |
+| **[SolarWinds Database Performance Monitor (DPM)](https://solarwinds.com)** | Cloud-native SaaS database performance profiler offering second-by-second query latency analysis, execution plan inspection, and anomaly detection for MySQL, PostgreSQL, MongoDB, and Redis. | ~$142/database/month (billed annually) | 30-day fully functional free trial for SaaS/cloud offerings (14-day free trial for self-hosted DPA) | ~$4.4B acquisition valuation (2025) / $796.9M annual revenue (FY2024) |
+| **[EverSQL](https://eversql.com)** | AI-powered SQL query optimizer and index advisor that analyzes slow queries, rewrites inefficient SQL statements, and generates optimal composite indexes for MySQL and PostgreSQL. | $29–$40+/month (entry developer plans); $129/month (Starter) | Free forever: 1 query optimization, 1 database/sensor, ~0.5 GB/month data limit | Acquired by Aiven ($3B valuation) in 2023 |
+| **[Redgate SQL Monitor](https://red-gate.com)** | Comprehensive performance monitoring and query profiling platform for SQL Server, PostgreSQL, MySQL, and Oracle featuring real-time wait statistics, blocking chain detection, and query plan analysis. | ~$1,233/server/year (1–4 servers) | 14-day fully functional free trial (no credit card required) | $135M+ ARR (private) |
+| **[Percona Monitoring and Management (PMM - Managed / Enterprise)](https://percona.com)** | Enterprise-supported deployment of Percona's database observability suite featuring deep Query Analytics (QAN) for dissecting query fingerprints, execution counts, and latency distributions. | $0 for PMM software; Enterprise Support priced per server/node (tens of thousands/year for 40+ servers) | Free forever (100% open-source PMM with no host/user limits); 30-day trial on AWS Marketplace wrapper | ~$35M–$41M est. annual revenue (private) |
+| **[OtterTune](https://ottertune.com)** | Machine-learning-driven database tuning and profiling service that analyzes query workloads and runtime metrics to optimize PostgreSQL and MySQL knobs, indexes, and queries. | ~$550/database instance/month (historical; shut down mid-2024) | 30-day free trial for up to 3 Amazon database instances (historical; service defunct) | ~$1.3M–$2.2M est. ARR / $14.5M–$17.1M raised (defunct) |
+| **[pganalyze](https://pganalyze.com)** | Specialized PostgreSQL performance monitoring and query tuning platform that automatically collects `EXPLAIN` plans, analyzes vacuum/bloat behavior, and provides actionable index recommendations. | $149/month (Production plan, 1 database server) | 14-day free trial (no credit card required) | ~$880K est. annual revenue (bootstrapped) |
+| **[DBmarlin](https://dbmarlin.com)** | Cross-platform database performance monitoring and query profiling solution featuring time-slice wait analysis, change detection, and execution plan tracking across Oracle, SQL Server, PostgreSQL, and MySQL. | $0 (Free); Premium quoted per license volume & contract length | Free forever: monitor 1 database instance (no credit card required) | 11–50 employees (Application Performance Ltd, private) |
 
 
 
